@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081326">
+<title>Close AI — Sua inteligência, mais perto</title>
+<style>
+:root{--bg:#071225;--panel:#0d1d35;--panel2:#122947;--line:#203956;--text:#edf5ff;--muted:#9eb2cc;--blue:#31c5f4;--purple:#6376f5;--good:#45d6a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#12385a 0,transparent 34%),radial-gradient(ellipse at 90% 10%,#25265c 0,transparent 30%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:0 22px 26px}.top{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #20334d}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;letter-spacing:.3px}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,#39d5ff,#5d71f6);display:grid;place-items:center;color:#06152b;font-size:24px;font-weight:900;box-shadow:0 8px 28px #31c5f433}.topright{display:flex;gap:10px;align-items:center}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 12px;color:var(--muted);font-size:12px}.online{width:7px;height:7px;background:var(--good);display:inline-block;border-radius:50%;margin-right:6px}
+.hero{padding:40px 0 25px}.eyebrow{color:#70d9ff;font-size:12px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:10px 0 12px;letter-spacing:-1.3px}.gradient{background:linear-gradient(90deg,#53d9ff,#9c9aff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:650px;margin:0}
+.layout{display:grid;grid-template-columns: minmax(0,1.45fr) minmax(290px,.8fr);gap:18px}.card{background:linear-gradient(160deg,#10233eeb,#0b192eee);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 55px #0002}.chat{min-height:590px;display:flex;flex-direction:column;overflow:hidden}.cardhead{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.cardhead strong{font-size:15px}.sub{color:var(--muted);font-size:12px}.messages{padding:22px;display:flex;flex-direction:column;gap:15px;flex:1;min-height:300px;max-height:430px;overflow:auto}.msg{max-width:88%;padding:13px 16px;border-radius:17px;white-space:pre-wrap;overflow-wrap:anywhere}.bot{align-self:flex-start;background:#142e4d;border:1px solid #244667;border-bottom-left-radius:5px}.user{align-self:flex-end;background:linear-gradient(120deg,#147eaf,#4d62d6);border-bottom-right-radius:5px}.composer{padding:15px 18px;border-top:1px solid var(--line)}.composebox{display:flex;gap:10px;align-items:flex-end;background:#08172b;border:1px solid #294463;border-radius:15px;padding:9px}.composebox textarea{resize:vertical;min-height:44px;max-height:120px;flex:1;border:0;outline:0;background:transparent;color:var(--text);padding:9px}.send{border:0;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--purple));color:#071326;font-weight:800;padding:12px 16px}.hint{font-size:11px;color:#8299b6;margin:9px 3px 0}
+.side{display:flex;flex-direction:column;gap:18px}.tool{padding:18px}.tool h2{font-size:16px;margin:0 0 4px}.tool p{font-size:12px;color:var(--muted);margin:0 0 14px}.field{display:flex;flex-direction:column;gap:6px;margin:10px 0}.field label{font-size:12px;color:#b8c9df;font-weight:650}.field input,.field select,.field textarea{width:100%;background:#08172b;border:1px solid #294463;color:var(--text);border-radius:11px;padding:11px 12px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#43c9f5}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:10px}.action{width:100%;border:1px solid #3579a4;background:#103958;color:#e9f8ff;border-radius:12px;padding:11px;font-weight:750}.action.primary{border:0;color:#071326;background:linear-gradient(120deg,#38d2f4,#7180ff)}.result{background:#08172b;border:1px solid #294463;border-radius:12px;padding:12px;min-height:48px;margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}.small{font-size:11px;color:#8fa6c2;margin-top:9px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.feature{padding:14px;border:1px solid var(--line);background:#0c1d33cc;border-radius:14px}.feature b{display:block;font-size:13px;margin:5px 0 2px}.feature span{font-size:11px;color:var(--muted)}.ico{font-size:20px}.footer{text-align:center;color:#7188a6;font-size:11px;padding:25px 0 5px}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.chat{min-height:520px}.messages{max-height:380px}.hero{padding-top:30px}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.app{padding:0 13px 20px}.top{height:66px}.brand{font-size:18px}.logo{width:39px;height:39px}.pill{display:none}.hero h1{font-size:33px}.messages{padding:15px}.msg{max-width:95%}.twocol{gap:7px}.tool{padding:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="brand"><div class="logo">C</div><span>CLOSE AI</span></div>
+  <div class="topright"><span class="pill"><i class="online"></i>Assistente demonstrativo</span></div>
+</header>
+<section class="hero">
+  <div class="eyebrow">Uma nova forma de criar</div>
+  <h1>Olá! Eu sou a <span class="gradient">Close AI.</span></h1>
+  <p>Um espaço simples para conversar, traduzir ideias e fazer cálculos. Escolha uma ferramenta e comece.</p>
+</section>
+<main class="layout">
+  <section class="card chat">
+    <div class="cardhead"><div><strong>💬 Conversa com a Close</strong><div class="sub">Seu espaço de ideias</div></div><span class="pill">Português</span></div>
+    <div class="messages" id="messages" aria-live="polite">
+      <div class="msg bot">Oi! 👋 Que bom ter você aqui. Posso ajudar com cálculos e pequenas tarefas nesta versão de demonstração. Para conversar sobre qualquer assunto com inteligência artificial, será necessário conectar um serviço de IA ao site.</div>
+    </div>
+    <div class="composer">
+      <div class="composebox"><textarea id="chatInput" placeholder="Escreva sua mensagem..." rows="1"></textarea><button class="send" id="sendBtn">Enviar ➤</button></div>
+      <div class="hint">Dica: experimente “2023 × 2023” ou use o tradutor ao lado.</div>
+    </div>
+  </section>
+  <aside class="side">
+    <section class="card tool">
+      <h2>🌎 Tradutor</h2><p>Traduza frases entre vários idiomas.</p>
+      <div class="twocol">
+        <div class="field"><label for="from">De</label><select id="from"><option value="pt">Português</option><option value="en">Inglês</option><option value="es">Espanhol</option><option value="fr">Francês</option><option value="de">Alemão</option><option value="it">Italiano</option><option value="ja">Japonês</option><option value="zh">Chinês</option><option value="ko">Coreano</option><option value="ru">Russo</option><option value="ar">Árabe</option></select></div>
+        <div class="field"><label for="to">Para</label><select id="to"><option value="en">Inglês</option><option value="pt">Português</option><option value="es">Espanhol</option><option value="fr">Francês</option><option value="de">Alemão</option><option value="it">Italiano</option><option value="ja">Japonês</option><option value="zh">Chinês</option><option value="ko">Coreano</option><option value="ru">Russo</option><option value="ar">Árabe</option></select></div>
+      </div>
+      <div class="field"><label for="sourceText">Texto para traduzir</label><textarea id="sourceText" rows="3" placeholder="Digite ou cole seu texto..."></textarea></div>
+      <button class="action primary" id="translateBtn">Traduzir agora</button>
+      <div class="result" id="translation" aria-live="polite">Sua tradução aparecerá aqui.</div>
+      <div class="small">A tradução usa um serviço público de demonstração e precisa de conexão com a internet. Evite enviar textos privados.</div>
+    </section>
+    <section class="card tool">
+      <h2>🧮 Calculadora</h2><p>Faça contas sem sair da página.</p>
+      <div class="field"><label for="calcInput">Expressão</label><input id="calcInput" placeholder="Ex.: (2023 * 2023) + 10" inputmode="decimal"></div>
+      <button class="action" id="calcBtn">Calcular</button>
+      <div class="result" id="calcResult">O resultado aparecerá aqui.</div>
+      <div class="small">Use +, −, ×, ÷ e parênteses.</div>
+    </section>
+  </aside>
+</main>
+<section class="features">
+  <div class="feature"><div class="ico">🌐</div><b>Vários idiomas</b><span>Traduções em poucos passos.</span></div>
+  <div class="feature"><div class="ico">💬</div><b>Chat simples</b><span>Uma interface clara e amigável.</span></div>
+  <div class="feature"><div class="ico">🧮</div><b>Cálculos rápidos</b><span>Resultados direto na conversa.</span></div>
+</section>
+<footer class="footer">CLOSE AI · Projeto independente · Versão inicial de demonstração</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function addMessage(text,who){const el=document.createElement('div');el.className='msg '+who;el.textContent=text;$('messages').appendChild(el);$('messages').scrollTop=$('messages').scrollHeight}
+function safeCalc(expr){
+  if(!/^[0-9+\-*/().%\s]+$/.test(expr)) throw Error('Use apenas números e operadores matemáticos.');
+  const result=Function('"use strict";return ('+expr+')')();
+  if(!Number.isFinite(result)) throw Error('Não foi possível calcular essa expressão.');
+  return Number.isInteger(result)?result: Number(result.toFixed(8));
+}
+function sendChat(){
+ const value=$('chatInput').value.trim();if(!value)return;
+ addMessage(value,'user');$('chatInput').value='';
+ try{const normalized=value.replace(/,/g,'.').replace(/[×x]/gi,'*').replace(/÷/g,'/').replace(/[−–]/g,'-');
+  if(/[0-9]/.test(normalized)&&/^[0-9+\-*/().%\s]+$/.test(normalized)){addMessage('O resultado é '+safeCalc(normalized)+' 🧮','bot')}
+  else if(/^(oi|olá|ola|bom dia|boa tarde|boa noite)\b/i.test(value)){addMessage('Olá! 😊 Como posso ajudar você hoje? Posso fazer cálculos ou traduzir um texto na ferramenta ao lado.','bot')}
+  else if(/obrigad/i.test(value)){addMessage('Por nada! 💙 Estou aqui para ajudar.','bot')}
+  else {addMessage('Ainda estou na versão inicial. Já consigo fazer cálculos e traduzir textos pela ferramenta ao lado. Para responder perguntas abertas como um chatbot de IA, preciso ser conectada a um modelo de inteligência artificial por um servidor seguro.','bot')}
+ }catch(e){addMessage(e.message,'bot')}
+}
+$('sendBtn').addEventListener('click',sendChat);
+$('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendChat()}});
+$('calcBtn').addEventListener('click',()=>{try{$('calcResult').textContent=String(safeCalc($('calcInput').value.trim()))}catch(e){$('calcResult').textContent=e.message}});
+$('calcInput').addEventListener('keydown',e=>{if(e.key==='Enter')$('calcBtn').click()});
+$('translateBtn').addEventListener('click',async()=>{
+ const text=$('sourceText').value.trim(),from=$('from').value,to=$('to').value,btn=$('translateBtn');
+ if(!text){$('translation').textContent='Digite um texto para traduzir.';return}
+ if(from===to){$('translation').textContent='Escolha idiomas diferentes.';return}
+ btn.disabled=true;btn.textContent='Traduzindo...';$('translation').textContent='Conectando ao serviço de tradução...';
+ try{
+  const url='https://api.mymemory.translated.net/get?q='+encodeURIComponent(text)+'&langpair='+from+'|'+to;
+  const response=await fetch(url);if(!response.ok)throw Error('Serviço indisponível.');
+  const data=await response.json();
+  if(data.responseStatus!==200)throw Error(data.responseDetails||'Não foi possível traduzir agora.');
+  $('translation').textContent=data.responseData.translatedText||'Nenhuma tradução retornada.';
+ }catch(e){$('translation').textContent='Não consegui traduzir agora. Verifique sua conexão e tente novamente.'}
+ finally{btn.disabled=false;btn.textContent='Traduzir agora'}
+});
+</script>
+</body>
+</html>
